@@ -29,7 +29,9 @@ class Dene < Formula
   end
 
   def install
-    bin.install Dir.glob("dene-v#{version}-*/dene").first
+    # Homebrew stages a single-directory tarball by its contents,
+    # so the binary may sit at the stage root or one level down.
+    bin.install Dir.glob("**/dene").first
   end
 
   test do
