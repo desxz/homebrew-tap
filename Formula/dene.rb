@@ -29,10 +29,7 @@ class Dene < Formula
   end
 
   def install
-    # Homebrew stages a single-directory tarball by its contents,
-    # so the binary may sit at the stage root or one level down.
-    STDERR.puts "DEBUG CWD=#{Dir.pwd} ENTRIES=#{Dir.entries('.').inspect}"
-    bin.install "dene-v#{version}-aarch64-apple-darwin/dene"
+    bin.install "dene"
   end
 
   test do
