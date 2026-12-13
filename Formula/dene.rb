@@ -7,24 +7,24 @@ class Dene < Formula
   on_macos do
     on_arm do
       url "https://github.com/desxz/dene/releases/download/v0.1.0/dene-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e0b97fa0cfe6388c462f27ac4d4d8569ae179033c5a3e1bb4a487d3641344de5"
+      sha256 "d898997dbcffa543b863c28afda8970b362e15e7bb4d119075c33178061d99ef"
     end
 
     on_intel do
       url "https://github.com/desxz/dene/releases/download/v0.1.0/dene-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "0f4ff383295d6f0cd3e6e7c607d241846415b1442f78ff9ee3c46a8b88185f33"
+      sha256 "c3c053e00657b3981587f524f8964945f6f911d13eb7b7f0908b83c34b543d10"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/desxz/dene/releases/download/v0.1.0/dene-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b33e761d3030b895556f8a769a059e8914f068dccbf1b5a5bb38e75f98648231"
+      sha256 "61fb0f9b4063ee5df66fce2ce1bc75ab0f5d6ff16d4f7f15caa5db434cd8bead"
     end
 
     on_intel do
       url "https://github.com/desxz/dene/releases/download/v0.1.0/dene-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "86571cdc1937e7c07459ce642d39e8b5f3984a066bcec20414a2d893332b8298"
+      sha256 "444be7b5671d35ee7f4a5e59a2cdec7da46296fd247c2884b7da1dcbe0d31abe"
     end
   end
 
